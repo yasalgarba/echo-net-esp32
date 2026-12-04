@@ -4,6 +4,7 @@ A Connectionless, Hop-Bounded Off-Grid Mesh Network for Emergency Telemetry and 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Arduino ESP32](https://img.shields.io/badge/Arduino%20ESP32-2.x%20%7C%203.x-00979D.svg)](https://github.com/espressif/arduino-esp32)
 [![GitHub Release](https://img.shields.io/github/v/release/yasalgarba/echo-net-esp32)](https://github.com/yasalgarba/echo-net-esp32/releases)
+
 Overview
 --------
 ECHO-Net v2 (*Emergency, Connectionless, Hop-bounded, Off-grid*) is a low-power, off-grid mesh communication system built on ESP32 microcontrollers over **ESP-NOW** for disaster response, blackouts, and resource-limited environments where cellular towers, Wi-Fi routers, or internet access are unavailable. It connects remote field nodes, intermediate relay nodes, and a central relief/command node so people can send coded alerts, safe check-ins, cancellations, and environmental telemetry—and receive delivery receipts and human operator acknowledgements—without external network infrastructure.
