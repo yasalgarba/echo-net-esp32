@@ -6,12 +6,10 @@ authors:
   - family-names: "Garba"
     given-names: "Yasal"
     affiliation: "Al-Nahrain University, Baghdad, Iraq"
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # replace with your ORCID iD
-version: "2.0.0"
-date-released: "2026-12-15"                           # replace with the real release date
+version: 1.0.1
+date-released: 2026-12-04
 license: MIT
 repository-code: "https://github.com/yasalgarba/echo-net-esp32"
-# doi: "10.5281/zenodo.TODO"                          # add after the first Zenodo release
 keywords:
   - ESP32
   - ESP-NOW
