@@ -1,0 +1,87 @@
+% ECHO-Net paper skeleton (IEEE conference style). Replace every TODO with text supported by your data.
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{url}
+
+\begin{document}
+
+\title{ECHO-Net: A Connectionless, Hop-Bounded Off-Grid Mesh Network\\for Emergency Telemetry and Alerting Over ESP-NOW}
+
+\author{\IEEEauthorblockN{Yasal Garba}
+\IEEEauthorblockA{Department of Information and Communication Engineering\\
+Al-Nahrain University, Baghdad, Iraq\\
+Email: TODO}
+\and
+\IEEEauthorblockN{TODO Supervisor}
+\IEEEauthorblockA{Department of Information and Communication Engineering\\
+Al-Nahrain University, Baghdad, Iraq\\
+Email: TODO}}
+
+\maketitle
+
+\begin{abstract}
+% 150--200 words: problem, gap, approach, measured results (numbers!), conclusion. Write this LAST.
+TODO.
+\end{abstract}
+
+\begin{IEEEkeywords}
+emergency communication, disaster management, ESP-NOW, ESP32, wireless mesh, off-grid
+\end{IEEEkeywords}
+
+\section{Introduction}
+% Problem (why communication fails in the first hours), gap (what existing solutions lack for low-cost remote sites),
+% your approach in one paragraph, and a list of 3--4 contributions. End with the paper outline.
+TODO.
+
+\section{Related Work}
+% Group by theme: disaster/emergency communication systems; low-power wireless mesh and flooding; ESP-NOW/ESP32 studies;
+% LoRa-based emergency messengers. Say what each lacks compared with your design. Cite only papers you have read.
+TODO.
+
+\section{System Design}
+\subsection{Requirements and Design Goals}
+TODO.
+\subsection{Roles and Packet Format}
+% Figure: architecture (field --unicast--> relay --broadcast--> center). Table: packet fields (34 bytes).
+% State that the first hop is unicast to the relay's MAC (MAC-level acknowledgements and retries) and why.
+TODO.
+\subsection{Reliable Alert Delivery over Connectionless Broadcast}
+% Burst of copies, immediate forwarding, receipt vs operator ACK, never-give-up retries, keep-alive recovery.
+TODO.
+\subsection{Hop-Bounded Flooding and Reboot-Safe Duplicate Suppression}
+% TTL, random forwarding delay for non-urgent packets, time-windowed duplicate cache: the failure you found and fixed.
+TODO.
+\subsection{Operator Interface and Self-Monitoring}
+% Latched alarm, ACK/CLEAR/MUTE, site names, OFFLINE detection, beacon.
+TODO.
+
+\section{Implementation}
+% Hardware (ESP32, ESP32-S3, ESP32-CAM), firmware (Arduino-ESP32 version, libraries), cost table, repository and DOI.
+TODO.
+
+\section{Experimental Method}
+% Testbed, environments, parameters, number of repetitions, metrics, baselines (v1) and ablations, statistics.
+TODO.
+
+\section{Results}
+% One subsection per research question. Tables with n and 95\% confidence intervals; figures with distributions.
+TODO.
+
+\section{Discussion and Limitations}
+% What the results mean, what they do not show (small testbed, indoor, no encryption, flooding scalability),
+% threats to validity, safety statement (prototype, not a certified emergency system).
+TODO.
+
+\section{Conclusion and Future Work}
+TODO.
+
+\section*{Acknowledgment}
+% Supervisor, laboratory, funding. If you used AI tools, state how, following the venue's policy.
+TODO.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

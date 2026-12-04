@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ECHO-Net: A Connectionless, Hop-Bounded Off-Grid Mesh Network for Emergency Telemetry and Alerting Over ESP-NOW"
+type: software
+authors:
+  - family-names: "Garba"
+    given-names: "Yasal"
+    affiliation: "Al-Nahrain University, Baghdad, Iraq"
+    orcid: "https://orcid.org/0000-0000-0000-0000"   # replace with your ORCID iD
+version: "2.0.0"
+date-released: "2026-12-15"                           # replace with the real release date
+license: MIT
+repository-code: "https://github.com/<your-github-username>/echo-net-esp32"
+# doi: "10.5281/zenodo.TODO"                          # add after the first Zenodo release
+keywords:
+  - ESP32
+  - ESP-NOW
+  - mesh network
+  - disaster communication
+  - emergency alerting
+  - wireless sensor network
