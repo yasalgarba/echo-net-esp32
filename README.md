@@ -7,83 +7,70 @@ A Connectionless, Hop-Bounded Off-Grid Mesh Network for Emergency Telemetry and 
 
 Overview
 --------
-ECHO-Net v2 (*Emergency, Connectionless, Hop-bounded, Off-grid*) is a low-power, off-grid mesh communication system built on ESP32 microcontrollers over **ESP-NOW** for disaster response, blackouts, and resource-limited environments where cellular towers, Wi-Fi routers, or internet access are unavailable. It connects remote field nodes, intermediate relay nodes, and a central relief/command node so people can send coded alerts, safe check-ins, cancellations, and environmental telemetry—and receive delivery receipts and human operator acknowledgements—without external network infrastructure.
+ECHO-Net v2 (*Emergency, Connectionless, Hop-bounded, Off-grid*) is a low-power, off-grid mesh communication system built on ESP32 microcontrollers over **ESP-NOW** for disaster response, blackouts, and resource-limited environments where cellular towers, Wi-Fi routers, or internet access are unavailable[cite: 1, 22, 23, 24]. It connects remote field nodes, intermediate relay nodes, and a central relief/command node so people can send coded alerts, safe check-ins, cancellations, and environmental telemetry—and receive delivery receipts and human operator acknowledgements—without external network infrastructure[cite: 1, 22, 23, 24].
 
 ## Why
-Natural disasters, grid blackouts and infrastructure failures can disable cellular base stations and internet
- back-haul, cutting
-communication during the first hours of an emergency. ECHO-Net lets people at a remote site (for example a
- flooded village) send
-a coded alert and a temperature report to a help center, over several radio hops, with no network infrastructure
- at all.
-## What it does
-- **Three alert buttons** at the field node: RED (rescue / medical), YELLOW (supplies / help), GREEN (I am safe;
- held 1.5 s = cancel).
-- **Reliable delivery on top of connectionless ESP-NOW:** urgent packets are sent as three copies a few
- milliseconds apart, relays
- forward them immediately, the center returns an automatic **receipt**, and the field node keeps retrying
- (never gives up)
- until it gets one. The operator's **ACK** is a separate, human confirmation.
-- **Latched alarm** at the center: lights and buzzer stay on until the operator acknowledges; OLED shows the
- site name,
- what is needed, waiting time and route; temperature and humidity of each site; a map of all nodes.
-- **Self-monitoring:** center beacon (field nodes show whether the network is alive), relay HELLO, OFFLINE
- detection.
-- **Self-healing:** keep-alive repeats let the center rebuild an alert after a center reboot and repair a lost
- ACK;
- time-windowed duplicate suppression makes reboots safe.
+Natural disasters, grid blackouts, and infrastructure failures can disable cellular base stations and internet backhaul, cutting communication during the first critical hours of an emergency[cite: 1, 22]. ECHO-Net v2 lets people at a remote site (such as a flooded village) send coded alerts and temperature/humidity readings to a help center over radio hops with no external network infrastructure[cite: 1, 4, 22, 23].
 
+## What It Does
+- **Three alert buttons** at the field node: **RED** (rescue / medical), **YELLOW** (supplies / help), **GREEN** (I am safe; held 1.5 s = cancel)[cite: 2, 23].
+- **Reliable delivery on top of connectionless ESP-NOW:** Urgent packets are sent as three copies a few milliseconds apart, relays forward them immediately, the center returns an automatic **receipt** (`T_RCPT`), and the field node keeps retrying (never gives up) until it gets one[cite: 2, 22, 23]. The operator's **ACK** (`T_ACK`) is a separate, human confirmation[cite: 2, 22, 23].
+- **Latched alarm** at the center: Lights and buzzer stay on until the operator acknowledges; the OLED shows the site name, what is needed, waiting time, and route, alongside site temperature/humidity and a map of all nodes[cite: 2, 22].
+- **Self-monitoring:** Center beacon (`T_BEACON` every 3 s so field nodes show whether the network is alive), relay `HELLO` (`T_HELLO` every 10 s), and `OFFLINE` detection[cite: 2, 22, 23, 24].
+- **Self-healing:** Keep-alive repeats let the center rebuild an alert after a center reboot and repair a lost ACK, while time-windowed duplicate suppression (`DUP_WINDOW_MS`) makes reboots safe[cite: 22, 23, 24].
 
-
-##Key Features
-------------
-- **Connectionless ESP-NOW Mesh & Hop-Bounded Flooding:** Operates on a fixed Wi-Fi channel (`1`) with a configurable hop limit (`START_TTL = 4`), duplicate suppression with a time window (`DUP_WINDOW_MS`), and random forwarding delays (`FWD_DELAY_MIN`–`FWD_DELAY_MAX`), while forwarding urgent packets immediately with redundancy.
-- **Separate Machine Receipt and Human Acknowledgement:** Field nodes retry unconfirmed alerts with backoff and keep-alive intervals until a delivery receipt (`T_RCPT`) arrives; operators press `ACK` to send `T_ACK`, confirming help is on the way.
-- **Latched Alarms, Operator Controls, & Offline Detection:** The center node maintains per-site state, sounds latched audible/visual alarms until acknowledged, supports 30-second buzzer muting (`MUTE`) and clearing (`CLEAR`), broadcasts periodic beacons (`T_BEACON`), and flags silent nodes as `OFFLINE`.
-- **Multi-Site OLED Dashboard & Node Status UI:** A FreeRTOS UI task on Core 0 drives a 128x64 I2C OLED display showing live site counts, active alerts, waiting timers, hop counts, rotating telemetry, and a node map strip, complemented by PWM/status LEDs and a buzzer.
-- **Periodic Telemetry & Privacy-Minded Payloads:** Field nodes report temperature and humidity from a DHT11 sensor alongside short non-personal site labels (no patient or personal names, as packets are unencrypted in this build).
-- **Arduino IDE Compatible:** Works with ESP32 Arduino core `2.x` or `3.x` (core `3.x` provides RSSI values in receive callbacks).
+## Key Features
+- **Connectionless ESP-NOW Mesh & Hop-Bounded Flooding:** Operates on a fixed Wi-Fi channel (`1`) with a configurable hop limit (`START_TTL = 4`), time-windowed duplicate suppression (`DUP_WINDOW_MS`), and random forwarding delays (`FWD_DELAY_MIN`–`FWD_DELAY_MAX`), while forwarding urgent packets immediately with redundancy[cite: 22, 23, 24].
+- **Separate Machine Receipt and Human Acknowledgement:** Field nodes retry unconfirmed alerts with backoff and keep-alive intervals until a delivery receipt (`T_RCPT`) arrives; operators press `ACK` to send `T_ACK`, confirming help is on the way[cite: 2, 22, 23].
+- **Latched Alarms, Operator Controls, & Offline Detection:** The center node maintains per-site state, sounds latched audible/visual alarms until acknowledged, supports 30-second buzzer muting (`MUTE`) and clearing (`CLEAR`), broadcasts periodic beacons (`T_BEACON`), and flags silent nodes as `OFFLINE`[cite: 2, 22].
+- **Multi-Site OLED Dashboard & Node Status UI:** A FreeRTOS UI task on Core 0 drives a 128x64 I2C OLED display showing live site counts, active alerts, waiting timers, hop counts, rotating telemetry, and a node map strip, complemented by PWM/status LEDs and a buzzer[cite: 22].
+- **Periodic Telemetry & Privacy-Minded Payloads:** Field nodes report temperature and humidity from a DHT11 sensor alongside short non-personal site labels (no patient or personal names, as packets are unencrypted in this build)[cite: 3, 22, 23].
+- **Arduino IDE Compatible:** Works with ESP32 Arduino core `2.x` or `3.x` (core `3.x` provides RSSI values in receive callbacks)[cite: 1, 6, 22, 23, 24].
 
 Hardware
 --------
-- **Center Node:** ESP32 Dev Module (`MAC EC:E3:34:1B:28:18`, `Node ID 1`) with a 0.96" I2C OLED (`0x3C`), active buzzer, 3 LEDs (red, yellow, green with `220 Ω` resistors), and 3 buttons (`ACK`, `CLEAR`, `MUTE`).
-- **Relay Node:** AI-Thinker ESP32-CAM (`MAC FC:E8:C0:A1:F3:04`, `Node ID 2`) with on-board status LED (`GPIO33`) and optional external `ALIVE` (`GPIO13`) and `LINK` (`GPIO14`) LEDs via `220 Ω` resistors.
-- **Field Node:** ESP32-S3-CAM (`MAC 80:B5:4E:C5:DD:10`, `Node ID 3`, configurable `2–16`) with a DHT11 sensor, 3 alert/status LEDs (red, yellow, green with `220 Ω` resistors), and 3 buttons (`RED`, `YELLOW`, `GREEN`).
+- **Center Node:** ESP32 Dev Module (`MAC EC:E3:34:1B:28:18`, `Node ID 1`) with a 0.96" I2C OLED (`0x3C`), active buzzer, 3 LEDs (red, yellow, green with `220 Ω` resistors), and 3 buttons (`ACK`, `CLEAR`, `MUTE`)[cite: 22].
+- **Relay Node:** AI-Thinker ESP32-CAM (`MAC FC:E8:C0:A1:F3:04`, `Node ID 2`) with on-board status LED (`GPIO33`) and optional external `ALIVE` (`GPIO13`) and `LINK` (`GPIO14`) LEDs via `220 Ω` resistors[cite: 24].
+- **Field Node:** ESP32-S3-CAM (`MAC 80:B5:4E:C5:DD:10`, `Node ID 3`, configurable `2–16`) with a DHT11 sensor, 3 alert/status LEDs (red, yellow, green with `220 Ω` resistors), and 3 buttons (`RED`, `YELLOW`, `GREEN`)[cite: 23].
 
-All nodes share Wi-Fi channel `1` and use ESP-NOW with a 34-byte packed packet structure covering telemetry, alerts, receipts, acknowledgements, ping/pong measurements, center beacons (`3 s`), and relay `HELLO` packets (`10 s`). Field-to-center traffic is directed through the relay (`RELAY_MAC`), with optional MAC allow-listing (`USE_MAC_ALLOWLIST`) and bench-top line emulation (`EMULATE_LINE`).
+All nodes share Wi-Fi channel `1` and use ESP-NOW with a 34-byte packed packet structure covering telemetry, alerts, receipts, acknowledgements, ping/pong measurements, center beacons (`3 s`), and relay `HELLO` packets (`10 s`)[cite: 22, 23, 24]. Field-to-center traffic is directed through the relay (`RELAY_MAC`), with optional MAC allow-listing (`USE_MAC_ALLOWLIST`) and bench-top line emulation (`EMULATE_LINE`)[cite: 22, 23, 24].
 
 Software
 --------
 The repository provides three role-specific Arduino sketches:
 
-- `ECHO_Center.ino` – Multi-site OLED dashboard (Core 0 task), latched alarm and buzzer logic, operator button handling (`ACK`, `CLEAR`, `MUTE`), periodic `T_BEACON` transmission, offline detection, and `p` serial ping testing.
-- `ECHO_Relay.ino` – Packet forwarding with hop-bounded flooding and duplicate suppression, periodic `T_HELLO` heartbeats, and status/link LED indicators.
-- `ECHO_Field.ino` – `RED` (medical/rescue), `YELLOW` (supplies/help), and `GREEN` (short press = safe check-in; 1.5 s hold = cancel alert) button handling, alert retries and keep-alives, DHT11 telemetry, RGB status LEDs, and serial test commands (`1`, `2`, `3`, `c`, `p`, `b`).
+- `ECHO_Center.ino` – Multi-site OLED dashboard (Core 0 task), latched alarm and buzzer logic, operator button handling (`ACK`, `CLEAR`, `MUTE`), periodic `T_BEACON` transmission, offline detection, and `p` serial ping testing[cite: 22].
+- `ECHO_Relay.ino` – Packet forwarding with hop-bounded flooding and duplicate suppression, periodic `T_HELLO` heartbeats, and status/link LED indicators[cite: 24].
+- `ECHO_Field.ino` – `RED` (medical/rescue), `YELLOW` (supplies/help), and `GREEN` (short press = safe check-in; 1.5 s hold = cancel alert) button handling, alert retries and keep-alives, DHT11 telemetry, RGB status LEDs, and serial test commands (`1`, `2`, `3`, `c`, `p`, `b`)[cite: 23].
 
-Each sketch documents board selection, pin assignments, and compile-time configuration options in its top header comment.
+Each sketch documents board selection, pin assignments, and compile-time configuration options in its top header comment[cite: 22, 23, 24].
 
 Getting Started
 ---------------
-1. **Install IDE & Board Support:** Install Arduino IDE (or VS Code with PlatformIO) and add the **esp32 by Espressif Systems** board package (`2.x` or `3.x`).
+1. **Install IDE & Board Support:** Install Arduino IDE (or VS Code with PlatformIO) and add the **esp32 by Espressif Systems** board package (`2.x` or `3.x`)[cite: 6, 22, 23, 24].
 2. **Install Libraries:** Install the required libraries via the Library Manager:
-   - `Adafruit SSD1306`
-   - `Adafruit GFX Library`
-   - `DHT sensor library` and `Adafruit Unified Sensor` (for the field node)
-3. **Wire the Hardware:** Connect LEDs, buttons, buzzer, OLED, and DHT11 according to the pin definitions in each sketch's header comment, avoiding restricted/strapping/flash/PSRAM/camera pins on each board.
-4. **Configure & Upload:** Set `NODE_ID`, `SITE_LABEL` / screen text, `EMULATE_LINE`, and `ALLOWED_MACS` (or `USE_MAC_ALLOWLIST`), select the target board and PSRAM/flash options (for ESP32-S3), and flash at `115200` baud (for AI-Thinker ESP32-CAM, use a USB-serial / `ESP32-CAM-MB` adapter and tie `GPIO0` to `GND` during upload, then remove and reset).
-5. **Power Safely:** Power all nodes from a solid `5 V / 1 A` supply, and place a `470 µF` capacitor across `5 V` and `GND` on the relay board to prevent Wi-Fi transmit brownouts.
+   - `Adafruit SSD1306`[cite: 6, 22]
+   - `Adafruit GFX Library`[cite: 6, 22]
+   - `DHT sensor library` and `Adafruit Unified Sensor` (for the field node)[cite: 6, 23]
+3. **Wire the Hardware:** Connect LEDs, buttons, buzzer, OLED, and DHT11 according to the pin definitions in each sketch's header comment, avoiding restricted/strapping/flash/PSRAM/camera pins on each board[cite: 6, 22, 23, 24].
+4. **Configure & Upload:** Set `NODE_ID`, `SITE_LABEL` / screen text, `EMULATE_LINE`, and `ALLOWED_MACS` (or `USE_MAC_ALLOWLIST`), select the target board and PSRAM/flash options (for ESP32-S3), and flash at `115200` baud (for AI-Thinker ESP32-CAM, use a USB-serial / `ESP32-CAM-MB` adapter and tie `GPIO0` to `GND` during upload, then remove and reset)[cite: 22, 23, 24].
+5. **Power Safely:** Power all nodes from a solid `5 V / 1 A` supply, and place a `470 µF` capacitor across `5 V` and `GND` on the relay board to prevent Wi-Fi transmit brownouts[cite: 24].
 
 Visuals & Documentation
 -----------------------
-Add diagrams, bench photos, and evaluation outputs to `docs/` and `results/` and reference them in your README:
+| Relief Center OLED Preview | Complete 3-Node Bench Setup |
+| :---: | :---: |
+| ![ECHO-Net v2 OLED Preview](docs/oled_preview_simulated.png) | ![All Boards After Connection](docs/All_Board_after_connection.jpg) |
 
-- **System Architecture & Wiring (`docs/architecture.png`, `docs/wiring.png`):** Topology diagram showing field, relay, and center nodes, packet flow, and pin connections.
-- **Hardware & OLED Photos (`docs/setup_all.jpg`, `docs/center_oled.jpg`, `docs/field_node.jpg`, `docs/relay_node.jpg`):** Bench setup and close-ups of the OLED in standby/telemetry, active alert, and offline states.
-- **Demo & Measurement Plots (`docs/demo.gif`, `results/delay_by_hops.png`, `results/success_by_distance.png`):** Short end-to-end alert/ACK capture and plots generated from serial logs.
+| Relief Center (`ESP32-Dev`) | Relay Node (`ESP32-CAM`) | Field Node (`ESP32-S3-CAM`) |
+| :---: | :---: | :---: |
+| ![Center Board After Connection](docs/centerBoard_after_connection.jpg) | ![Relay Board After Connection](docs/relayBoard_after_connection.jpg) | ![Field Board After Connection](docs/fieldBoard_after_connection.jpg) |
+
+Additional hardware photos (before connection), schematics/notes (`docs/architecture.md`, `docs/wiring.md`), experiment logs/guides (`docs/experiments.md`), and the full report (`docs/ECHO-Net_v2_Full_Report.pdf`) are stored in `docs/`, while evaluation logs and plots live in `data/` and `results/`[cite: 10, 27].
 
 Limitations & Future Work
 -------------------------
-This build is a prototype rather than a certified emergency or medical system: ESP-NOW packets here are unencrypted (MAC allow-listing is a filter, not cryptographic security), flooding and 2.4 GHz wireless face congestion and range limits across walls or wide areas, and DHT11 operating limits apply in high heat. Planned extensions include encrypted ESP-NOW, LoRa links for extended range, non-volatile node ID/label storage, deep-sleep battery operation, additional sensors (such as water-level sensing), and multi-center redundancy.
+This build is a prototype rather than a certified emergency or medical system[cite: 5]: ESP-NOW packets here are unencrypted (MAC allow-listing is a filter, not cryptographic security)[cite: 22, 23, 24], flooding and 2.4 GHz wireless face congestion and range limits across walls or wide areas[cite: 4, 5, 10], and DHT11 operating limits apply in high heat[cite: 5]. Planned extensions include encrypted ESP-NOW, LoRa links for extended range, non-volatile node ID/label storage, deep-sleep battery operation, additional sensors (such as water-level sensing), and multi-center redundancy[cite: 5, 10].
 
 Repository Layout
 -----------------
