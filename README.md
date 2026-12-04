@@ -86,7 +86,7 @@ If you use ECHO-Net in your research or project, please cite it using the **Cite
   publisher    = {Zenodo},
   version      = {v1.0.0},
   doi          = {10.5281/zenodo.24842110},
-  url          = {https://doi.org}
+  mail          = {yasalgarba10@gmail.com}
 }
 ```
 
