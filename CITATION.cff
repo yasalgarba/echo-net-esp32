@@ -6,10 +6,11 @@ authors:
   - family-names: "Garba"
     given-names: "Yasal"
     affiliation: "Al-Nahrain University, Baghdad, Iraq"
-version: 1.0.1
+version: 1.0.0
 date-released: 2026-12-04
 license: MIT
-repository-code: "https://github.com/yasalgarba/echo-net-esp32"
+doi: 10.5281/zenodo.24842110
+repository-code: "https://github.com"
 keywords:
   - ESP32
   - ESP-NOW
