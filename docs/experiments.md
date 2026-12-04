@@ -44,18 +44,50 @@ selects `RELAY_MAC` in `txRaw()` to compare unicast and broadcast first hops).
 | E9 | Load | shorter `TELEMETRY_MS`; more field boards if available | alert success and delay vs load |
 | E10 | Operator path | ACK pressed 0.3 s after each alert | ACK latency and ACK repair after loss |
 
-## 4. Analysis commands
+## 4. Measurement tables
+
+### 4.1 Experiment results log (E1–E10)
+Fill in measured values only (include Wilson 95% CI for proportions and median / p95 / bootstrap CI for delays; export aggregated rows to `results/*.csv`).
+
+| Exp | Condition / Parameter | N (alerts / pings) | Delivery Ratio (Wilson 95% CI) | 1st-Attempt Success (Wilson 95% CI) | Delivery Delay Median / p95 (ms, Bootstrap CI) | Alert-to-Screen / ACK Latency (ms) | TX Overhead / Notes |
+|---|---|---|---|---|---|---|---|
+| E1 | 1 m + 1 m LOS (baseline) | | | | | | |
+| E2 | First hop 5 / 10 / 20 m; second hop 5 / 10 / 20 m | | | | | | |
+| E3 | `START_TTL` = 1, 2, 4 | | | | | | |
+| E4 | 0, 1, 2 walls (field-relay / relay-center) | | | | | | |
+| E5 | Wi-Fi Ch 1, 6, 11 under active traffic | | | | | | |
+| E6 | Ablation (v1, v2, no-burst, no-keepalive, bcast-1st-hop) | | | | | | |
+| E7 | 20 reboots per node (field, center, relay), RED at +1 s | | | | | | |
+| E8 | Outage & recovery (relay, field, center) | | | | | | |
+| E9 | Load (`TELEMETRY_MS` / active field nodes) | | | | | | |
+| E10 | Operator ACK at +0.3 s (with/without packet loss) | | | | | | |
+
+### 4.2 Range, ping RTT, and RSSI table (5 m, 10 m, 20 m)
+
+| Distance (m) | Path / Obstacles | Wi-Fi Channel & Occupancy | Ping Delivery % (100 pings) | RTT Median / p95 (ms) | Mean / Median RSSI (dBm, Core 3.x) | Alert Delivery % (Wilson 95% CI) |
+|---|---|---|---|---|---|---|
+| 5 m | | | | | | |
+| 10 m | | | | | | |
+| 20 m | | | | | | |
+
+### 4.3 Power consumption table (5 V supply)
+
+| Node | Board & ID | Supply Voltage & Cap | Idle / Standby Current (mA) | Active TX / Alarm Current (mA) | Measurement Method & Notes |
+|---|---|---|---|---|---|
+| Center | ESP32-Dev (ID 1) | 5 V | | | OLED + buzzer + LEDs |
+| Relay | ESP32-CAM (ID 2) | 5 V + 470 µF cap | | | `T_HELLO` / forwarding bursts |
+| Field | ESP32-S3-CAM (ID 3) | 5 V | | | DHT11 + `T_ALERT` retries + LEDs |
+
+### 4.4 Failure, reboot, and recovery timing table (E7 & E8)
+
+| Scenario | Trigger / Fault Injected | Expected State / Indicator | Measured Time to Detect / Flag (s) | Measured Recovery Time After Restore (s) | Notes / Failures Observed |
+|---|---|---|---|---|---|
+| E7 Reboot | Power cycle Field / Center / Relay (20x) | Unique alert ID, no stale drop | | | Compare v1 vs v2 |
+| E8 Relay off | Power off Relay (ID 2), then restore | Field "searching", Relay LINK LED, Center `OFFLINE` | | | |
+| E8 Field off | Power off Field (ID 3), then restore | Center `OFFLINE` (~26 s window) | | | |
+| E8 Center off | Power off Center (ID 1), then restore | Field "no network" (10 s link timeout) | | | |
+
+## 5. Analysis commands
 ```bash
 python tools/analyze.py data/lab_E2_1relay_run03_field.log     # ping and alert statistics of one run
 python tools/stats_helpers.py                                  # demo of the confidence-interval helpers
-```
-Collect all runs of one condition into a table (a spreadsheet or pandas), then compute the metrics above and make the figures
-with matplotlib. Commit the table (`results/*.csv`) and the plotting script so every figure can be regenerated.
-
-## 5. Quality checklist
-- [ ] Every run has notes (conditions, firmware commit) and a raw log in `data/`.
-- [ ] At least 30 repetitions per condition; failures and outliers are kept and reported.
-- [ ] Conditions interleaved or randomised, not run in one block per condition.
-- [ ] Wi-Fi activity around the test site recorded.
-- [ ] Figures regenerate from `data/` with one script.
-- [ ] Simulation results (if any) are clearly labelled as simulation.
