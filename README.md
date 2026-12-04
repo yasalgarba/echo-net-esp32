@@ -1,6 +1,9 @@
 ECHO-Net v2
 A Connectionless, Hop-Bounded Off-Grid Mesh Network for Emergency Telemetry and Alerting Over ESP-NOW
 ====================================================================================================
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Arduino ESP32](https://img.shields.io/badge/Arduino%20ESP32-2.x%20%7C%203.x-00979D.svg)](https://github.com/espressif/arduino-esp32)
+[![GitHub Release](https://img.shields.io/github/v/release/yasalgarba/echo-net-esp32)](https://github.com/yasalgarba/echo-net-esp32/releases)
 
 Overview
 --------
