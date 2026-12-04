@@ -73,6 +73,24 @@ Limitations & Future Work
 -------------------------
 This build is a prototype rather than a certified emergency or medical system[cite: 5]: ESP-NOW packets here are unencrypted (MAC allow-listing is a filter, not cryptographic security)[cite: 22, 23, 24], flooding and 2.4 GHz wireless face congestion and range limits across walls or wide areas[cite: 4, 5, 10], and DHT11 operating limits apply in high heat[cite: 5]. Planned extensions include encrypted ESP-NOW, LoRa links for extended range, non-volatile node ID/label storage, deep-sleep battery operation, additional sensors (such as water-level sensing), and multi-center redundancy[cite: 5, 10].
 
+## Citation
+
+If you use ECHO-Net in your research or project, please cite it using the **Cite this repository** button in the sidebar or the BibTeX entry below:
+
+```bibtex
+@software{garba_2026_echo_net,
+  author       = {Garba, Yasal},
+  title        = {{ECHO-Net: A Connectionless, Hop-Bounded Off-Grid Mesh Network for Emergency Telemetry and Alerting Over ESP-NOW}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.24842110},
+  url          = {https://doi.org}
+}
+```
+
+
 Repository Layout
 -----------------
 ```text
