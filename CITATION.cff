@@ -10,7 +10,7 @@ authors:
 version: "2.0.0"
 date-released: "2026-12-15"                           # replace with the real release date
 license: MIT
-repository-code: "https://github.com/<your-github-username>/echo-net-esp32"
+repository-code: "https://github.com/yasalgarba/echo-net-esp32"
 # doi: "10.5281/zenodo.TODO"                          # add after the first Zenodo release
 keywords:
   - ESP32
