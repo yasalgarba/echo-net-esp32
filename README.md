@@ -102,8 +102,16 @@ echo-net-esp32/
 ├── data/
 ├── results/
 └── docs/
-    ├── architecture.png
-    ├── wiring.png
-    ├── center_oled.jpg
-    ├── demo.gif
-    └── report.pdf
+    ├── All_Board_after_connection.jpg
+    ├── All_Board_before_connection.jpg
+    ├── ECHO-Net_v2_Full_Report.pdf
+    ├── architecture.md
+    ├── centerBoard_after_connection.jpg
+    ├── centerBoard_before_connection.jpg
+    ├── experiments.md
+    ├── fieldBoard_after_connection.jpg
+    ├── fieldBoard_before_connection.jpg
+    ├── oled_preview_simulated.png
+    ├── relayBoard_after_connection.jpg
+    ├── relayBoard_before_connection.jpg
+    └── wiring.md
