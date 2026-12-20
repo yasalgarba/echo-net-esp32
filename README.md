@@ -59,13 +59,20 @@ Getting Started
 
 Visuals & Documentation
 -----------------------
-| Relief Center OLED Preview | Complete 3-Node Bench Setup |
-| :---: | :---: |
-| ![ECHO-Net v2 OLED Preview](docs/oled_preview_simulated.png) | ![All Boards After Connection](docs/All_Board_after_connection.jpg) |
+| Relief Center OLED Preview |
+| :---: |
+| ![ECHO-Net v2 OLED Preview](docs/oled_preview_simulated.png) |
+| Complete 3-Node Bench Setup |
+| :---: |
+![All Boards After Connection](docs/All_Board_after_connection.jpg) |
 
 | Relief Center (`ESP32-Dev`) | Relay Node (`ESP32-CAM`) | Field Node (`ESP32-S3-CAM`) |
 | :---: | :---: | :---: |
 | ![Center Board After Connection](docs/centerBoard_after_connection.jpg) | ![Relay Board After Connection](docs/relayBoard_after_connection.jpg) | ![Field Board After Connection](docs/fieldBoard_after_connection.jpg) |
+
+| ECHO-Net v2 in Action |
+| :---: |
+| ![Center Board After Connection](docs/centerBoard_after_connection.jpg) |
 
 Additional hardware photos (before connection), schematics/notes (`docs/architecture.md`, `docs/wiring.md`), experiment logs/guides (`docs/experiments.md`), and the full report (`docs/ECHO-Net_v2_Full_Report.pdf`) are stored in `docs/`, while evaluation logs and plots live in `data/` and `results/`[cite: 10, 27].
 
