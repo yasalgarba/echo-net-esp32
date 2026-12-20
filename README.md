@@ -124,6 +124,7 @@ echo-net-esp32/
     ├── architecture.md
     ├── centerBoard_after_connection.jpg
     ├── centerBoard_before_connection.jpg
+    ├── echo-net-demo.gif
     ├── experiments.md
     ├── fieldBoard_after_connection.jpg
     ├── fieldBoard_before_connection.jpg
