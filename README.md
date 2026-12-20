@@ -72,7 +72,7 @@ Visuals & Documentation
 
 | ECHO-Net v2 in Action |
 | :---: |
-| ![Center Board After Connection](docs/centerBoard_after_connection.jpg) |
+| ![Center Board After Connection](docs/echo-net-demo.gif) |
 
 Additional hardware photos (before connection), schematics/notes (`docs/architecture.md`, `docs/wiring.md`), experiment logs/guides (`docs/experiments.md`), and the full report (`docs/ECHO-Net_v2_Full_Report.pdf`) are stored in `docs/`, while evaluation logs and plots live in `data/` and `results/`[cite: 10, 27].
 
