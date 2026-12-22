@@ -102,33 +102,69 @@ Repository Layout
 -----------------
 ```text
 echo-net-esp32/
+├── .gitignore
+├── CITATION.cff
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── experiment.txt
+├── LICENSE
+├── QUICK_START.md
 ├── README.md
+├── data/
+│   ├── .gitkeep
+│   ├── aborted_run01_field.log
+│   ├── lab_E1_run01_field.log
+│   ├── lab_E1_run01_field.ts.log
+│   ├── lab_E1_run02_field.log
+│   ├── lab_E1_run02_field.ts.log
+│   ├── lab_E1_run03_field.log
+│   └── lab_E1_run03_field.ts.log
+├── docs/
+│   ├── All_Board_after_connection.jpg
+│   ├── All_Board_before_connection.jpg
+│   ├── architecture.md
+│   ├── centerBoard_after_connection.jpg
+│   ├── centerBoard_before_connection.jpg
+│   ├── ECHO-Net Measurement Day Checklist (Experiment E1).pdf
+│   ├── echo-net-demo.gif
+│   ├── ECHO-Net_v2_Full_Report.pdf
+│   ├── experiments.md
+│   ├── fieldBoard_after_connection.jpg
+│   ├── fieldBoard_before_connection.jpg
+│   ├── oled_preview_simulated.png
+│   ├── relayBoard_after_connection.jpg
+│   ├── relayBoard_before_connection.jpg
+│   ├── wiring.md
+│   └── wiring.png
 ├── firmware/
+│   ├── baseline-v1/
+│   │   ├── ECHO_Center.ino
+│   │   ├── ECHO_Field.ino
+│   │   ├── ECHO_Relay.ino
+│   │   └── README.md
+│   ├── ECHO_ButtonTest/
+│   │   └── ECHO_ButtonTest.ino
 │   ├── ECHO_Center/
 │   │   └── ECHO_Center.ino
-│   ├── ECHO_Relay/
-│   │   └── ECHO_Relay.ino
 │   ├── ECHO_Field/
 │   │   └── ECHO_Field.ino
-│   └── HardwareTest/
-│       └── HardwareTest.ino
-├── tools/
-│   ├── logger.py
-│   └── analyze.py
-├── data/
+│   ├── ECHO_LinkTest/
+│   │   └── ECHO_LinkTest.ino
+│   └── ECHO_Relay/
+│       └── ECHO_Relay.ino
+├── paper/
+│   ├── main.tex
+│   ├── README.md
+│   └── references.bib
 ├── results/
-└── docs/
-    ├── All_Board_after_connection.jpg
-    ├── All_Board_before_connection.jpg
-    ├── ECHO-Net_v2_Full_Report.pdf
-    ├── architecture.md
-    ├── centerBoard_after_connection.jpg
-    ├── centerBoard_before_connection.jpg
-    ├── echo-net-demo.gif
-    ├── experiments.md
-    ├── fieldBoard_after_connection.jpg
-    ├── fieldBoard_before_connection.jpg
-    ├── oled_preview_simulated.png
-    ├── relayBoard_after_connection.jpg
-    ├── relayBoard_before_connection.jpg
-    └── wiring.md
+│   ├── .gitkeep
+│   ├── aborted_run01_alert_delay_hist.png
+│   ├── E1_run01_alert_delay_hist.png
+│   ├── E1_run02_alert_delay_hist.png
+│   ├── E1_run03_alert_delay_hist.png
+│   └── pilot4_run01_alert_delay_hist.png
+└── tools/
+    ├── analyze.py
+    ├── logger.py
+    └── stats_helpers.py
+
