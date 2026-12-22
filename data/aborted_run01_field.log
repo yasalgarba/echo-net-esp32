@@ -1,0 +1,1270 @@
+BTN,134618,YELLOW
+INFO,this alert is already on its way
+ALERT,134784,2,20750,37
+STAT,135000,rx,47,tx,74,fwd,44,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,135159,YELLOW
+INFO,this alert is already on its way
+BTN,135384,YELLOW
+INFO,this alert is already on its way
+BTN,135518,YELLOW
+INFO,this alert is already on its way
+BTN,136059,YELLOW
+INFO,this alert is already on its way
+BTN,136284,YELLOW
+INFO,this alert is already on its way
+BTN,136418,YELLOW
+INFO,this alert is already on its way
+BTN,136959,YELLOW
+INFO,this alert is already on its way
+BTN,137184,YELLOW
+INFO,this alert is already on its way
+ALERT,137222,2,20750,38
+BTN,137859,YELLOW
+INFO,this alert is already on its way
+BTN,138084,YELLOW
+INFO,this alert is already on its way
+BTN,138218,YELLOW
+INFO,this alert is already on its way
+BTN,138759,YELLOW
+INFO,this alert is already on its way
+BTN,138984,YELLOW
+INFO,this alert is already on its way
+BTN,139118,YELLOW
+INFO,this alert is already on its way
+ALERT,139644,2,20750,39
+BTN,139659,YELLOW
+INFO,this alert is already on its way
+BTN,139884,YELLOW
+INFO,this alert is already on its way
+STAT,140000,rx,49,tx,76,fwd,46,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,140018,YELLOW
+INFO,this alert is already on its way
+BTN,140559,YELLOW
+INFO,this alert is already on its way
+BTN,140784,YELLOW
+INFO,this alert is already on its way
+BTN,140918,YELLOW
+INFO,this alert is already on its way
+BTN,141459,YELLOW
+INFO,this alert is already on its way
+BTN,141684,YELLOW
+INFO,this alert is already on its way
+BTN,141818,YELLOW
+INFO,this alert is already on its way
+ALERT,142121,2,20750,40
+BTN,142359,YELLOW
+INFO,this alert is already on its way
+BTN,142584,YELLOW
+INFO,this alert is already on its way
+BTN,142718,YELLOW
+INFO,this alert is already on its way
+BTN,143259,YELLOW
+INFO,this alert is already on its way
+BTN,143484,YELLOW
+INFO,this alert is already on its way
+BTN,143618,YELLOW
+INFO,this alert is already on its way
+BTN,144159,YELLOW
+INFO,this alert is already on its way
+BTN,144384,YELLOW
+INFO,this alert is already on its way
+BTN,144518,YELLOW
+INFO,this alert is already on its way
+ALERT,144526,2,20750,41
+STAT,145000,rx,51,tx,79,fwd,48,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,145059,YELLOW
+INFO,this alert is already on its way
+BTN,145284,YELLOW
+INFO,this alert is already on its way
+BTN,145418,YELLOW
+INFO,this alert is already on its way
+BTN,145959,YELLOW
+INFO,this alert is already on its way
+BTN,146184,YELLOW
+INFO,this alert is already on its way
+BTN,146318,YELLOW
+INFO,this alert is already on its way
+BTN,146859,YELLOW
+INFO,this alert is already on its way
+ALERT,146971,2,20750,42
+BTN,147218,YELLOW
+INFO,this alert is already on its way
+BTN,147759,YELLOW
+INFO,this alert is already on its way
+BTN,147984,YELLOW
+INFO,this alert is already on its way
+BTN,148118,YELLOW
+INFO,this alert is already on its way
+BTN,148659,YELLOW
+INFO,this alert is already on its way
+BTN,148884,YELLOW
+INFO,this alert is already on its way
+BTN,149018,YELLOW
+INFO,this alert is already on its way
+ALERT,149387,2,20750,43
+BTN,149559,YELLOW
+INFO,this alert is already on its way
+BTN,149784,YELLOW
+INFO,this alert is already on its way
+BTN,149918,YELLOW
+INFO,this alert is already on its way
+STAT,150000,rx,52,tx,81,fwd,49,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,150459,YELLOW
+INFO,this alert is already on its way
+BTN,150684,YELLOW
+INFO,this alert is already on its way
+BTN,150818,YELLOW
+INFO,this alert is already on its way
+BTN,151359,YELLOW
+INFO,this alert is already on its way
+BTN,151584,YELLOW
+INFO,this alert is already on its way
+BTN,151718,YELLOW
+INFO,this alert is already on its way
+ALERT,151802,2,20750,44
+BTN,152259,YELLOW
+INFO,this alert is already on its way
+BTN,152484,YELLOW
+INFO,this alert is already on its way
+BTN,152618,YELLOW
+INFO,this alert is already on its way
+BTN,153159,YELLOW
+INFO,this alert is already on its way
+BTN,153384,YELLOW
+INFO,this alert is already on its way
+BTN,153518,YELLOW
+INFO,this alert is already on its way
+BTN,154059,YELLOW
+INFO,this alert is already on its way
+ALERT,154271,2,20750,45
+BTN,154418,YELLOW
+INFO,this alert is already on its way
+BTN,154959,YELLOW
+INFO,this alert is already on its way
+STAT,155000,rx,54,tx,84,fwd,51,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,155184,YELLOW
+INFO,this alert is already on its way
+BTN,155318,YELLOW
+INFO,this alert is already on its way
+BTN,155859,YELLOW
+INFO,this alert is already on its way
+BTN,156084,YELLOW
+INFO,this alert is already on its way
+BTN,156218,YELLOW
+INFO,this alert is already on its way
+ALERT,156714,2,20750,46
+BTN,156893,YELLOW
+INFO,this alert is already on its way
+BTN,156984,YELLOW
+INFO,this alert is already on its way
+BTN,157118,YELLOW
+INFO,this alert is already on its way
+BTN,157659,YELLOW
+INFO,this alert is already on its way
+BTN,157884,YELLOW
+INFO,this alert is already on its way
+BTN,158018,YELLOW
+INFO,this alert is already on its way
+BTN,158559,YELLOW
+INFO,this alert is already on its way
+BTN,158784,YELLOW
+INFO,this alert is already on its way
+BTN,158918,YELLOW
+INFO,this alert is already on its way
+ALERT,159174,2,20750,47
+BTN,159459,YELLOW
+INFO,this alert is already on its way
+BTN,159684,YELLOW
+INFO,this alert is already on its way
+BTN,159818,YELLOW
+INFO,this alert is already on its way
+STAT,160000,rx,56,tx,87,fwd,53,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,160359,YELLOW
+INFO,this alert is already on its way
+BTN,160584,YELLOW
+INFO,this alert is already on its way
+BTN,160718,YELLOW
+INFO,this alert is already on its way
+BTN,161259,YELLOW
+INFO,this alert is already on its way
+BTN,161484,YELLOW
+INFO,this alert is already on its way
+ALERT,161600,2,20750,48
+BTN,162159,YELLOW
+INFO,this alert is already on its way
+BTN,162384,YELLOW
+INFO,this alert is already on its way
+BTN,162518,YELLOW
+INFO,this alert is already on its way
+BTN,163059,YELLOW
+INFO,this alert is already on its way
+BTN,163284,YELLOW
+INFO,this alert is already on its way
+BTN,163418,YELLOW
+INFO,this alert is already on its way
+BTN,163959,YELLOW
+INFO,this alert is already on its way
+ALERT,164006,2,20750,49
+BTN,164184,YELLOW
+INFO,this alert is already on its way
+BTN,164318,YELLOW
+INFO,this alert is already on its way
+BTN,164859,YELLOW
+INFO,this alert is already on its way
+STAT,165000,rx,57,tx,89,fwd,54,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,165084,YELLOW
+INFO,this alert is already on its way
+BTN,165218,YELLOW
+INFO,this alert is already on its way
+BTN,165759,YELLOW
+INFO,this alert is already on its way
+BTN,165984,YELLOW
+INFO,this alert is already on its way
+BTN,166118,YELLOW
+INFO,this alert is already on its way
+ALERT,166438,2,20750,50
+BTN,166659,YELLOW
+INFO,this alert is already on its way
+BTN,166884,YELLOW
+INFO,this alert is already on its way
+BTN,167018,YELLOW
+INFO,this alert is already on its way
+BTN,167559,YELLOW
+INFO,this alert is already on its way
+BTN,167784,YELLOW
+INFO,this alert is already on its way
+BTN,167918,YELLOW
+INFO,this alert is already on its way
+BTN,168459,YELLOW
+INFO,this alert is already on its way
+BTN,168684,YELLOW
+INFO,this alert is already on its way
+BTN,168818,YELLOW
+INFO,this alert is already on its way
+ALERT,168862,2,20750,51
+BTN,169359,YELLOW
+INFO,this alert is already on its way
+BTN,169584,YELLOW
+INFO,this alert is already on its way
+BTN,169718,YELLOW
+INFO,this alert is already on its way
+STAT,170000,rx,59,tx,92,fwd,56,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,170259,YELLOW
+INFO,this alert is already on its way
+BTN,170484,YELLOW
+INFO,this alert is already on its way
+BTN,170618,YELLOW
+INFO,this alert is already on its way
+BTN,171159,YELLOW
+INFO,this alert is already on its way
+ALERT,171287,2,20750,52
+BTN,171518,YELLOW
+INFO,this alert is already on its way
+BTN,172059,YELLOW
+INFO,this alert is already on its way
+BTN,172284,YELLOW
+INFO,this alert is already on its way
+BTN,172418,YELLOW
+INFO,this alert is already on its way
+BTN,172959,YELLOW
+INFO,this alert is already on its way
+BTN,173184,YELLOW
+INFO,this alert is already on its way
+BTN,173318,YELLOW
+INFO,this alert is already on its way
+ALERT,173740,2,20750,53
+BTN,173993,YELLOW
+INFO,this alert is already on its way
+BTN,174084,YELLOW
+INFO,this alert is already on its way
+BTN,174218,YELLOW
+INFO,this alert is already on its way
+BTN,174759,YELLOW
+INFO,this alert is already on its way
+BTN,174984,YELLOW
+INFO,this alert is already on its way
+STAT,175000,rx,61,tx,94,fwd,58,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,175118,YELLOW
+INFO,this alert is already on its way
+BTN,175659,YELLOW
+INFO,this alert is already on its way
+BTN,175884,YELLOW
+INFO,this alert is already on its way
+BTN,176018,YELLOW
+INFO,this alert is already on its way
+ALERT,176156,2,20750,54
+BTN,176559,YELLOW
+INFO,this alert is already on its way
+BTN,176784,YELLOW
+INFO,this alert is already on its way
+BTN,176918,YELLOW
+INFO,this alert is already on its way
+BTN,177459,YELLOW
+INFO,this alert is already on its way
+BTN,177684,YELLOW
+INFO,this alert is already on its way
+BTN,177818,YELLOW
+INFO,this alert is already on its way
+BTN,178359,YELLOW
+INFO,this alert is already on its way
+BTN,178584,YELLOW
+INFO,this alert is already on its way
+ALERT,178632,2,20750,55
+BTN,178718,YELLOW
+INFO,this alert is already on its way
+BTN,179259,YELLOW
+INFO,this alert is already on its way
+BTN,179484,YELLOW
+INFO,this alert is already on its way
+BTN,179618,YELLOW
+INFO,this alert is already on its way
+STAT,180000,rx,62,tx,97,fwd,59,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,180159,YELLOW
+INFO,this alert is already on its way
+BTN,180384,YELLOW
+INFO,this alert is already on its way
+BTN,180518,YELLOW
+INFO,this alert is already on its way
+ALERT,181053,2,20750,56
+BTN,181284,YELLOW
+INFO,this alert is already on its way
+BTN,181418,YELLOW
+INFO,this alert is already on its way
+BTN,181959,YELLOW
+INFO,this alert is already on its way
+BTN,182184,YELLOW
+INFO,this alert is already on its way
+BTN,182318,YELLOW
+INFO,this alert is already on its way
+BTN,182859,YELLOW
+INFO,this alert is already on its way
+BTN,183084,YELLOW
+INFO,this alert is already on its way
+BTN,183218,YELLOW
+INFO,this alert is already on its way
+ALERT,183460,2,20750,57
+BTN,183759,YELLOW
+INFO,this alert is already on its way
+BTN,183984,YELLOW
+INFO,this alert is already on its way
+BTN,184118,YELLOW
+INFO,this alert is already on its way
+BTN,184659,YELLOW
+INFO,this alert is already on its way
+BTN,184884,YELLOW
+INFO,this alert is already on its way
+STAT,185000,rx,64,tx,100,fwd,61,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,185018,YELLOW
+INFO,this alert is already on its way
+BTN,185559,YELLOW
+INFO,this alert is already on its way
+BTN,185784,YELLOW
+INFO,this alert is already on its way
+ALERT,185917,2,20750,58
+BTN,186459,YELLOW
+INFO,this alert is already on its way
+BTN,186684,YELLOW
+INFO,this alert is already on its way
+BTN,186818,YELLOW
+INFO,this alert is already on its way
+BTN,187359,YELLOW
+INFO,this alert is already on its way
+BTN,187584,YELLOW
+INFO,this alert is already on its way
+BTN,187718,YELLOW
+INFO,this alert is already on its way
+BTN,188259,YELLOW
+INFO,this alert is already on its way
+ALERT,188319,2,20750,59
+BTN,188484,YELLOW
+INFO,this alert is already on its way
+BTN,189159,YELLOW
+INFO,this alert is already on its way
+BTN,189384,YELLOW
+INFO,this alert is already on its way
+BTN,189518,YELLOW
+INFO,this alert is already on its way
+STAT,190000,rx,66,tx,102,fwd,63,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,190059,YELLOW
+INFO,this alert is already on its way
+BTN,190284,YELLOW
+INFO,this alert is already on its way
+BTN,190418,YELLOW
+INFO,this alert is already on its way
+ALERT,190763,2,20750,60
+BTN,191093,YELLOW
+INFO,this alert is already on its way
+BTN,191184,YELLOW
+INFO,this alert is already on its way
+BTN,191318,YELLOW
+INFO,this alert is already on its way
+BTN,191859,YELLOW
+INFO,this alert is already on its way
+BTN,192084,YELLOW
+INFO,this alert is already on its way
+BTN,192218,YELLOW
+INFO,this alert is already on its way
+BTN,192759,YELLOW
+INFO,this alert is already on its way
+BTN,192984,YELLOW
+INFO,this alert is already on its way
+BTN,193118,YELLOW
+INFO,this alert is already on its way
+ALERT,193230,2,20750,61
+BTN,193659,YELLOW
+INFO,this alert is already on its way
+BTN,193884,YELLOW
+INFO,this alert is already on its way
+BTN,194018,YELLOW
+INFO,this alert is already on its way
+BTN,194559,YELLOW
+INFO,this alert is already on its way
+BTN,194784,YELLOW
+INFO,this alert is already on its way
+BTN,194918,YELLOW
+INFO,this alert is already on its way
+STAT,195000,rx,67,tx,105,fwd,64,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,195459,YELLOW
+INFO,this alert is already on its way
+ALERT,195632,2,20750,62
+BTN,195818,YELLOW
+INFO,this alert is already on its way
+BTN,196359,YELLOW
+INFO,this alert is already on its way
+BTN,196584,YELLOW
+INFO,this alert is already on its way
+BTN,196718,YELLOW
+INFO,this alert is already on its way
+BTN,197259,YELLOW
+INFO,this alert is already on its way
+BTN,197484,YELLOW
+INFO,this alert is already on its way
+BTN,197618,YELLOW
+INFO,this alert is already on its way
+ALERT,198048,2,20750,63
+BTN,198293,YELLOW
+INFO,this alert is already on its way
+BTN,198384,YELLOW
+INFO,this alert is already on its way
+BTN,198518,YELLOW
+INFO,this alert is already on its way
+BTN,199059,YELLOW
+INFO,this alert is already on its way
+BTN,199284,YELLOW
+INFO,this alert is already on its way
+BTN,199418,YELLOW
+INFO,this alert is already on its way
+BTN,199959,YELLOW
+INFO,this alert is already on its way
+STAT,200000,rx,69,tx,107,fwd,66,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,200184,YELLOW
+INFO,this alert is already on its way
+BTN,200318,YELLOW
+INFO,this alert is already on its way
+ALERT,200501,2,20750,64
+BTN,200859,YELLOW
+INFO,this alert is already on its way
+BTN,201084,YELLOW
+INFO,this alert is already on its way
+BTN,201218,YELLOW
+INFO,this alert is already on its way
+BTN,201759,YELLOW
+INFO,this alert is already on its way
+BTN,201984,YELLOW
+INFO,this alert is already on its way
+BTN,202118,YELLOW
+INFO,this alert is already on its way
+BTN,202793,YELLOW
+INFO,this alert is already on its way
+BTN,202884,YELLOW
+INFO,this alert is already on its way
+ALERT,202905,2,20750,65
+BTN,203018,YELLOW
+INFO,this alert is already on its way
+BTN,203559,YELLOW
+INFO,this alert is already on its way
+BTN,203784,YELLOW
+INFO,this alert is already on its way
+BTN,203918,YELLOW
+INFO,this alert is already on its way
+BTN,204459,YELLOW
+INFO,this alert is already on its way
+BTN,204684,YELLOW
+INFO,this alert is already on its way
+BTN,204818,YELLOW
+INFO,this alert is already on its way
+STAT,205000,rx,71,tx,110,fwd,68,macBlocked,0,lineBlocked,0,queueDrop,0
+ALERT,205324,2,20750,66
+BTN,205359,YELLOW
+INFO,this alert is already on its way
+BTN,205584,YELLOW
+INFO,this alert is already on its way
+BTN,205718,YELLOW
+INFO,this alert is already on its way
+BTN,206259,YELLOW
+INFO,this alert is already on its way
+BTN,206484,YELLOW
+INFO,this alert is already on its way
+BTN,206618,YELLOW
+INFO,this alert is already on its way
+BTN,207159,YELLOW
+INFO,this alert is already on its way
+BTN,207384,YELLOW
+INFO,this alert is already on its way
+BTN,207518,YELLOW
+INFO,this alert is already on its way
+ALERT,207739,2,20750,67
+BTN,208059,YELLOW
+INFO,this alert is already on its way
+BTN,208284,YELLOW
+INFO,this alert is already on its way
+BTN,208418,YELLOW
+INFO,this alert is already on its way
+BTN,208959,YELLOW
+INFO,this alert is already on its way
+BTN,209184,YELLOW
+INFO,this alert is already on its way
+BTN,209318,YELLOW
+INFO,this alert is already on its way
+BTN,209859,YELLOW
+INFO,this alert is already on its way
+STAT,210000,rx,72,tx,112,fwd,69,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,210084,YELLOW
+INFO,this alert is already on its way
+ALERT,210149,2,20750,68
+BTN,210759,YELLOW
+INFO,this alert is already on its way
+BTN,210984,YELLOW
+INFO,this alert is already on its way
+BTN,211118,YELLOW
+INFO,this alert is already on its way
+BTN,211659,YELLOW
+INFO,this alert is already on its way
+BTN,211884,YELLOW
+INFO,this alert is already on its way
+BTN,212018,YELLOW
+INFO,this alert is already on its way
+BTN,212559,YELLOW
+INFO,this alert is already on its way
+ALERT,212594,2,20750,69
+BTN,212918,YELLOW
+INFO,this alert is already on its way
+BTN,213459,YELLOW
+INFO,this alert is already on its way
+BTN,213684,YELLOW
+INFO,this alert is already on its way
+BTN,213818,YELLOW
+INFO,this alert is already on its way
+BTN,214359,YELLOW
+INFO,this alert is already on its way
+BTN,214584,YELLOW
+INFO,this alert is already on its way
+BTN,214718,YELLOW
+INFO,this alert is already on its way
+STAT,215000,rx,74,tx,115,fwd,71,macBlocked,0,lineBlocked,0,queueDrop,0
+ALERT,215028,2,20750,70
+BTN,215259,YELLOW
+INFO,this alert is already on its way
+BTN,215484,YELLOW
+INFO,this alert is already on its way
+BTN,215618,YELLOW
+INFO,this alert is already on its way
+BTN,216159,YELLOW
+INFO,this alert is already on its way
+BTN,216384,YELLOW
+INFO,this alert is already on its way
+BTN,216518,YELLOW
+INFO,this alert is already on its way
+BTN,217059,YELLOW
+INFO,this alert is already on its way
+BTN,217284,YELLOW
+INFO,this alert is already on its way
+BTN,217418,YELLOW
+INFO,this alert is already on its way
+ALERT,217432,2,20750,71
+BTN,217959,YELLOW
+INFO,this alert is already on its way
+BTN,218184,YELLOW
+INFO,this alert is already on its way
+BTN,218318,YELLOW
+INFO,this alert is already on its way
+BTN,218859,YELLOW
+INFO,this alert is already on its way
+BTN,219084,YELLOW
+INFO,this alert is already on its way
+BTN,219218,YELLOW
+INFO,this alert is already on its way
+BTN,219759,YELLOW
+INFO,this alert is already on its way
+ALERT,219870,2,20750,72
+BTN,219984,YELLOW
+INFO,this alert is already on its way
+STAT,220000,rx,76,tx,119,fwd,73,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,220118,YELLOW
+INFO,this alert is already on its way
+BTN,220659,YELLOW
+INFO,this alert is already on its way
+BTN,220884,YELLOW
+INFO,this alert is already on its way
+BTN,221018,YELLOW
+INFO,this alert is already on its way
+BTN,221559,YELLOW
+INFO,this alert is already on its way
+BTN,221784,YELLOW
+INFO,this alert is already on its way
+BTN,221918,YELLOW
+INFO,this alert is already on its way
+ALERT,222334,2,20750,73
+BTN,222459,YELLOW
+INFO,this alert is already on its way
+BTN,222684,YELLOW
+INFO,this alert is already on its way
+BTN,222818,YELLOW
+INFO,this alert is already on its way
+BTN,223359,YELLOW
+INFO,this alert is already on its way
+BTN,223718,YELLOW
+INFO,this alert is already on its way
+BTN,224259,YELLOW
+INFO,this alert is already on its way
+BTN,224618,YELLOW
+INFO,this alert is already on its way
+ALERT,224793,2,20750,74
+STAT,225000,rx,77,tx,121,fwd,74,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,225159,YELLOW
+INFO,this alert is already on its way
+BTN,225518,YELLOW
+INFO,this alert is already on its way
+BTN,226059,YELLOW
+INFO,this alert is already on its way
+BTN,226284,YELLOW
+INFO,this alert is already on its way
+BTN,226418,YELLOW
+INFO,this alert is already on its way
+BTN,226959,YELLOW
+INFO,this alert is already on its way
+BTN,227184,YELLOW
+INFO,this alert is already on its way
+ALERT,227239,2,20750,75
+BTN,227859,YELLOW
+INFO,this alert is already on its way
+BTN,228084,YELLOW
+INFO,this alert is already on its way
+BTN,228218,YELLOW
+INFO,this alert is already on its way
+BTN,228759,YELLOW
+INFO,this alert is already on its way
+BTN,228984,YELLOW
+INFO,this alert is already on its way
+BTN,229118,YELLOW
+INFO,this alert is already on its way
+BTN,229659,YELLOW
+INFO,this alert is already on its way
+ALERT,229665,2,20750,76
+BTN,229884,YELLOW
+INFO,this alert is already on its way
+STAT,230000,rx,79,tx,124,fwd,76,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,230018,YELLOW
+INFO,this alert is already on its way
+BTN,230559,YELLOW
+INFO,this alert is already on its way
+BTN,230784,YELLOW
+INFO,this alert is already on its way
+BTN,230918,YELLOW
+INFO,this alert is already on its way
+BTN,231459,YELLOW
+INFO,this alert is already on its way
+BTN,231909,YELLOW
+INFO,this alert is already on its way
+ALERT,232088,2,20750,77
+BTN,232359,YELLOW
+INFO,this alert is already on its way
+BTN,232584,YELLOW
+INFO,this alert is already on its way
+BTN,232718,YELLOW
+INFO,this alert is already on its way
+BTN,233259,YELLOW
+INFO,this alert is already on its way
+BTN,233484,YELLOW
+INFO,this alert is already on its way
+BTN,234159,YELLOW
+INFO,this alert is already on its way
+ALERT,234555,2,20750,78
+BTN,234609,YELLOW
+INFO,this alert is already on its way
+STAT,235000,rx,81,tx,126,fwd,78,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,235059,YELLOW
+INFO,this alert is already on its way
+BTN,235509,YELLOW
+INFO,this alert is already on its way
+BTN,235959,YELLOW
+INFO,this alert is already on its way
+BTN,236409,YELLOW
+INFO,this alert is already on its way
+BTN,236859,YELLOW
+INFO,this alert is already on its way
+ALERT,236966,2,20750,79
+BTN,237309,YELLOW
+INFO,this alert is already on its way
+BTN,237759,YELLOW
+INFO,this alert is already on its way
+BTN,238118,YELLOW
+INFO,this alert is already on its way
+BTN,238659,YELLOW
+INFO,this alert is already on its way
+BTN,238884,YELLOW
+INFO,this alert is already on its way
+BTN,239018,YELLOW
+INFO,this alert is already on its way
+ALERT,239397,2,20750,80
+BTN,239693,YELLOW
+INFO,this alert is already on its way
+BTN,239784,YELLOW
+INFO,this alert is already on its way
+BTN,239918,YELLOW
+INFO,this alert is already on its way
+STAT,240000,rx,82,tx,129,fwd,79,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,240459,YELLOW
+INFO,this alert is already on its way
+BTN,240909,YELLOW
+INFO,this alert is already on its way
+BTN,241359,YELLOW
+INFO,this alert is already on its way
+BTN,241718,YELLOW
+INFO,this alert is already on its way
+ALERT,241867,2,20750,81
+BTN,242259,YELLOW
+INFO,this alert is already on its way
+BTN,242484,YELLOW
+INFO,this alert is already on its way
+BTN,243159,YELLOW
+INFO,this alert is already on its way
+BTN,243384,YELLOW
+INFO,this alert is already on its way
+BTN,244059,YELLOW
+INFO,this alert is already on its way
+ALERT,244337,2,20750,82
+BTN,244509,YELLOW
+INFO,this alert is already on its way
+BTN,244959,YELLOW
+INFO,this alert is already on its way
+STAT,245000,rx,84,tx,131,fwd,81,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,245184,YELLOW
+INFO,this alert is already on its way
+BTN,245859,YELLOW
+INFO,this alert is already on its way
+BTN,246084,YELLOW
+INFO,this alert is already on its way
+BTN,246218,YELLOW
+INFO,this alert is already on its way
+BTN,246759,YELLOW
+INFO,this alert is already on its way
+ALERT,246780,2,20750,83
+BTN,247343,YELLOW
+INFO,this alert is already on its way
+BTN,247793,YELLOW
+INFO,this alert is already on its way
+BTN,248243,YELLOW
+INFO,this alert is already on its way
+BTN,248693,YELLOW
+INFO,this alert is already on its way
+BTN,249143,YELLOW
+INFO,this alert is already on its way
+ALERT,249258,2,20750,84
+BTN,249593,YELLOW
+INFO,this alert is already on its way
+STAT,250000,rx,86,tx,134,fwd,83,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,250043,YELLOW
+INFO,this alert is already on its way
+BTN,250493,YELLOW
+INFO,this alert is already on its way
+BTN,250943,YELLOW
+INFO,this alert is already on its way
+BTN,251393,YELLOW
+INFO,this alert is already on its way
+ALERT,251688,2,20750,85
+BTN,251843,YELLOW
+INFO,this alert is already on its way
+BTN,252137,YELLOW
+INFO,this alert is already on its way
+BTN,252609,YELLOW
+INFO,this alert is already on its way
+BTN,253059,YELLOW
+INFO,this alert is already on its way
+BTN,253509,YELLOW
+INFO,this alert is already on its way
+BTN,253959,YELLOW
+INFO,this alert is already on its way
+BTN,253989,YELLOW
+INFO,this alert is already on its way
+ALERT,254130,2,20750,86
+BTN,254409,YELLOW
+INFO,this alert is already on its way
+BTN,254859,YELLOW
+INFO,this alert is already on its way
+STAT,255000,rx,87,tx,136,fwd,84,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,255016,RED
+ALERT,255016,1,20751,1
+ALERT,255316,1,20751,2
+ALERT,255801,1,20751,3
+ALERT,256462,1,20751,4
+ALERT,257372,1,20751,5
+ALERT,258677,1,20751,6
+SEARCHING,258677,20751
+BTN,258909,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,259043,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,259359,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,259493,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,259809,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,259943,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+STAT,260000,rx,89,tx,143,fwd,86,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,260259,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,260393,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+ALERT,260534,1,20751,7
+BTN,260843,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,261159,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,261293,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,261609,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,261743,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,262059,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,262193,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,262509,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,262643,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,262959,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+ALERT,262966,1,20751,8
+BTN,263093,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,263409,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,263543,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,263859,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,263993,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,264309,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,264443,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,264759,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,264893,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+STAT,265000,rx,91,tx,146,fwd,88,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,265343,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+ALERT,265420,1,20751,9
+BTN,265659,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,265793,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,266109,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,266243,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,266559,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,266693,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,267009,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,267143,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,267459,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,267593,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+ALERT,267875,1,20751,10
+BTN,268043,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+BTN,268359,YELLOW
+INFO,lower priority ignored (hold GREEN to cancel)
+STAT,270000,rx,92,tx,148,fwd,89,macBlocked,0,lineBlocked,0,queueDrop,0
+ALERT,270288,1,20751,11
+ALERT,272707,1,20751,12
+STAT,275000,rx,94,tx,151,fwd,91,macBlocked,0,lineBlocked,0,queueDrop,0
+ALERT,275142,1,20751,13
+DELIVERED,275152,20751,20136,13
+ALERT,277652,1,20751,14
+ACKED,277806,20751,22790
+STAT,280000,rx,99,tx,153,fwd,93,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,285000,rx,101,tx,154,fwd,95,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,290000,rx,103,tx,154,fwd,97,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,295000,rx,106,tx,155,fwd,100,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,300000,rx,107,tx,156,fwd,101,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,305000,rx,110,tx,156,fwd,104,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,310000,rx,112,tx,157,fwd,106,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,315000,rx,114,tx,157,fwd,108,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,320000,rx,116,tx,158,fwd,110,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,325000,rx,119,tx,158,fwd,113,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,330000,rx,120,tx,159,fwd,114,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,335000,rx,123,tx,160,fwd,117,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,340000,rx,125,tx,160,fwd,119,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,345000,rx,127,tx,161,fwd,121,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,350000,rx,129,tx,161,fwd,123,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,355000,rx,132,tx,162,fwd,126,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,360000,rx,133,tx,162,fwd,127,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,365000,rx,136,tx,163,fwd,130,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,370000,rx,138,tx,164,fwd,132,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,375000,rx,140,tx,164,fwd,134,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,380000,rx,142,tx,165,fwd,136,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,385000,rx,145,tx,165,fwd,139,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,390000,rx,146,tx,166,fwd,140,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,395000,rx,149,tx,166,fwd,143,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,400000,rx,151,tx,167,fwd,145,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,405000,rx,153,tx,168,fwd,147,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,410000,rx,155,tx,168,fwd,149,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,415000,rx,158,tx,169,fwd,152,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,420000,rx,159,tx,169,fwd,153,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,425000,rx,162,tx,170,fwd,156,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,430000,rx,164,tx,170,fwd,158,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,435000,rx,166,tx,171,fwd,160,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,440000,rx,168,tx,172,fwd,162,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,445000,rx,171,tx,172,fwd,165,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,450000,rx,172,tx,173,fwd,166,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,455000,rx,175,tx,173,fwd,169,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,460000,rx,177,tx,174,fwd,171,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,465000,rx,179,tx,175,fwd,173,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,470000,rx,181,tx,175,fwd,175,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,475000,rx,184,tx,176,fwd,178,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,480000,rx,185,tx,176,fwd,179,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,485000,rx,188,tx,177,fwd,182,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,490000,rx,190,tx,177,fwd,184,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,495000,rx,192,tx,178,fwd,186,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,500000,rx,194,tx,179,fwd,188,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,505000,rx,197,tx,179,fwd,191,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,510000,rx,198,tx,180,fwd,192,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,515000,rx,201,tx,180,fwd,195,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,520000,rx,203,tx,181,fwd,197,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,525000,rx,205,tx,181,fwd,199,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,530000,rx,207,tx,182,fwd,201,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,535000,rx,210,tx,182,fwd,204,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,540000,rx,211,tx,183,fwd,205,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,545000,rx,214,tx,184,fwd,208,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,550000,rx,216,tx,184,fwd,210,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,555000,rx,218,tx,185,fwd,212,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,560000,rx,220,tx,185,fwd,214,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,565000,rx,223,tx,186,fwd,217,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,570000,rx,224,tx,186,fwd,218,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,575000,rx,227,tx,187,fwd,221,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,580000,rx,229,tx,188,fwd,223,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,585000,rx,231,tx,188,fwd,225,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,590000,rx,233,tx,189,fwd,227,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,595000,rx,236,tx,189,fwd,230,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,600000,rx,237,tx,190,fwd,231,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,605000,rx,240,tx,190,fwd,234,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,610000,rx,242,tx,191,fwd,236,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,615000,rx,244,tx,192,fwd,238,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,620000,rx,246,tx,192,fwd,240,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,625000,rx,249,tx,193,fwd,243,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,630000,rx,250,tx,193,fwd,244,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,635000,rx,253,tx,194,fwd,247,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,640000,rx,255,tx,194,fwd,249,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,645000,rx,257,tx,195,fwd,251,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,650000,rx,259,tx,196,fwd,253,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,655000,rx,261,tx,196,fwd,255,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,660000,rx,262,tx,197,fwd,256,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,665000,rx,262,tx,197,fwd,256,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,670000,rx,262,tx,198,fwd,256,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,675000,rx,262,tx,199,fwd,256,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,680000,rx,262,tx,199,fwd,256,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,685000,rx,263,tx,200,fwd,257,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,690000,rx,264,tx,200,fwd,258,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,695000,rx,266,tx,201,fwd,260,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,700000,rx,268,tx,201,fwd,262,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,705000,rx,269,tx,202,fwd,263,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,710000,rx,271,tx,203,fwd,265,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,715000,rx,272,tx,203,fwd,266,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,720000,rx,274,tx,204,fwd,268,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,725000,rx,275,tx,204,fwd,269,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,730000,rx,277,tx,205,fwd,271,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,735000,rx,278,tx,205,fwd,272,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,740000,rx,278,tx,206,fwd,272,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,745000,rx,278,tx,206,fwd,272,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,750000,rx,279,tx,207,fwd,273,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,755000,rx,279,tx,208,fwd,273,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,760000,rx,279,tx,208,fwd,273,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,760005,YELLOW
+ALERT,760305,2,20752,2
+ALERT,760832,2,20752,3
+ALERT,761499,2,20752,4
+ALERT,762430,2,20752,5
+ALERT,763798,2,20752,6
+SEARCHING,763798,20752
+BTN,763943,YELLOW
+INFO,this alert is already on its way
+BTN,764393,YELLOW
+INFO,this alert is already on its way
+BTN,764843,YELLOW
+INFO,this alert is already on its way
+STAT,765000,rx,279,tx,215,fwd,273,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,765293,YELLOW
+INFO,this alert is already on its way
+ALERT,765662,2,20752,7
+BTN,766059,YELLOW
+INFO,this alert is already on its way
+BTN,766509,YELLOW
+INFO,this alert is already on its way
+BTN,766959,YELLOW
+INFO,this alert is already on its way
+BTN,767409,YELLOW
+INFO,this alert is already on its way
+BTN,767859,YELLOW
+INFO,this alert is already on its way
+ALERT,768092,2,20752,8
+BTN,768309,YELLOW
+INFO,this alert is already on its way
+BTN,768759,YELLOW
+INFO,this alert is already on its way
+BTN,769343,YELLOW
+INFO,this alert is already on its way
+BTN,769793,YELLOW
+INFO,this alert is already on its way
+STAT,770000,rx,280,tx,217,fwd,274,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,770243,YELLOW
+INFO,this alert is already on its way
+ALERT,770537,2,20752,9
+BTN,770693,YELLOW
+INFO,this alert is already on its way
+BTN,771143,YELLOW
+INFO,this alert is already on its way
+BTN,771593,YELLOW
+INFO,this alert is already on its way
+BTN,772043,YELLOW
+INFO,this alert is already on its way
+BTN,772493,YELLOW
+INFO,this alert is already on its way
+BTN,772943,YELLOW
+INFO,this alert is already on its way
+BTN,773393,YELLOW
+INFO,this alert is already on its way
+BTN,773843,YELLOW
+INFO,this alert is already on its way
+BTN,774293,YELLOW
+INFO,this alert is already on its way
+BTN,774743,YELLOW
+INFO,this alert is already on its way
+STAT,775000,rx,282,tx,220,fwd,276,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,775193,YELLOW
+INFO,this alert is already on its way
+ALERT,775376,2,20752,11
+BTN,775643,YELLOW
+INFO,this alert is already on its way
+BTN,776093,YELLOW
+INFO,this alert is already on its way
+BTN,776543,YELLOW
+INFO,this alert is already on its way
+BTN,776993,YELLOW
+INFO,this alert is already on its way
+BTN,777443,YELLOW
+INFO,this alert is already on its way
+ALERT,777851,2,20752,12
+BTN,777893,YELLOW
+INFO,this alert is already on its way
+BTN,778343,YELLOW
+INFO,this alert is already on its way
+BTN,778793,YELLOW
+INFO,this alert is already on its way
+BTN,779243,YELLOW
+INFO,this alert is already on its way
+BTN,779693,YELLOW
+INFO,this alert is already on its way
+STAT,780000,rx,284,tx,223,fwd,278,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,780143,YELLOW
+INFO,this alert is already on its way
+ALERT,780301,2,20752,13
+BTN,780593,YELLOW
+INFO,this alert is already on its way
+BTN,781043,YELLOW
+INFO,this alert is already on its way
+BTN,781493,YELLOW
+INFO,this alert is already on its way
+BTN,781943,YELLOW
+INFO,this alert is already on its way
+BTN,782393,YELLOW
+INFO,this alert is already on its way
+ALERT,782720,2,20752,14
+BTN,782843,YELLOW
+INFO,this alert is already on its way
+BTN,783293,YELLOW
+INFO,this alert is already on its way
+BTN,783743,YELLOW
+INFO,this alert is already on its way
+BTN,784193,YELLOW
+INFO,this alert is already on its way
+BTN,784643,YELLOW
+INFO,this alert is already on its way
+STAT,785000,rx,285,tx,225,fwd,279,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,785093,YELLOW
+INFO,this alert is already on its way
+ALERT,785179,2,20752,15
+BTN,785543,YELLOW
+INFO,this alert is already on its way
+BTN,785993,YELLOW
+INFO,this alert is already on its way
+BTN,786443,YELLOW
+INFO,this alert is already on its way
+BTN,786893,YELLOW
+INFO,this alert is already on its way
+BTN,787343,YELLOW
+INFO,this alert is already on its way
+ALERT,787616,2,20752,16
+BTN,787793,YELLOW
+INFO,this alert is already on its way
+BTN,788243,YELLOW
+INFO,this alert is already on its way
+BTN,788693,YELLOW
+INFO,this alert is already on its way
+BTN,789143,YELLOW
+INFO,this alert is already on its way
+BTN,789593,YELLOW
+INFO,this alert is already on its way
+STAT,790000,rx,287,tx,228,fwd,281,macBlocked,0,lineBlocked,0,queueDrop,0
+ALERT,790031,2,20752,17
+BTN,790043,YELLOW
+INFO,this alert is already on its way
+BTN,790493,YELLOW
+INFO,this alert is already on its way
+BTN,790943,YELLOW
+INFO,this alert is already on its way
+BTN,791393,YELLOW
+INFO,this alert is already on its way
+BTN,791843,YELLOW
+INFO,this alert is already on its way
+BTN,792293,YELLOW
+INFO,this alert is already on its way
+ALERT,792450,2,20752,18
+BTN,792743,YELLOW
+INFO,this alert is already on its way
+BTN,793193,YELLOW
+INFO,this alert is already on its way
+BTN,793643,YELLOW
+INFO,this alert is already on its way
+BTN,794093,YELLOW
+INFO,this alert is already on its way
+BTN,794543,YELLOW
+INFO,this alert is already on its way
+ALERT,794890,2,20752,19
+DELIVERED,794896,20752,34891,19
+STAT,795000,rx,290,tx,231,fwd,283,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,795261,YELLOW
+INFO,this alert is already on its way
+BTN,796661,YELLOW
+INFO,this alert is already on its way
+ALERT,797396,2,20752,20
+BTN,798061,YELLOW
+INFO,this alert is already on its way
+ACKED,799050,20752,39045
+STAT,800000,rx,293,tx,233,fwd,284,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,805000,rx,296,tx,233,fwd,287,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,810000,rx,298,tx,234,fwd,289,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,812993,YELLOW
+ALERT,812993,2,20753,1
+DELIVERED,813001,20753,8,1
+BTN,813299,YELLOW
+INFO,this alert is already on its way
+BTN,814649,YELLOW
+INFO,this alert is already on its way
+STAT,815000,rx,301,tx,236,fwd,291,macBlocked,0,lineBlocked,0,queueDrop,0
+ALERT,815501,2,20753,2
+ACKED,816044,20753,3051
+STAT,820000,rx,305,tx,237,fwd,293,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,825000,rx,308,tx,238,fwd,296,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,829987,YELLOW
+ALERT,829987,2,20754,1
+DELIVERED,829995,20754,8,1
+STAT,830000,rx,310,tx,239,fwd,297,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,830293,YELLOW
+INFO,this alert is already on its way
+BTN,831643,YELLOW
+INFO,this alert is already on its way
+ALERT,832495,2,20754,2
+BTN,833043,YELLOW
+INFO,this alert is already on its way
+BTN,834443,YELLOW
+INFO,this alert is already on its way
+STAT,835000,rx,314,tx,241,fwd,300,macBlocked,0,lineBlocked,0,queueDrop,0
+ALERT,835106,2,20754,3
+BTN,835843,YELLOW
+INFO,this alert is already on its way
+BTN,837243,YELLOW
+INFO,this alert is already on its way
+ACKED,837392,20754,7405
+STAT,840000,rx,318,tx,243,fwd,302,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,845000,rx,320,tx,243,fwd,304,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,847072,GREEN
+ALERT,847406,3,20755,1
+DELIVERED,847413,20755,7,1
+ACKED,847413,20755,7
+BTN,848506,GREEN
+ALERT,848813,3,20756,1
+DELIVERED,848819,20756,6,1
+ACKED,848821,20756,8
+STAT,850000,rx,326,tx,246,fwd,306,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,855000,rx,329,tx,246,fwd,309,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,856039,YELLOW
+ALERT,856039,2,20757,1
+DELIVERED,856050,20757,11,1
+BTN,856345,YELLOW
+INFO,this alert is already on its way
+BTN,857695,YELLOW
+INFO,this alert is already on its way
+ACKED,857920,20757,1881
+STAT,860000,rx,332,tx,248,fwd,310,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,865000,rx,335,tx,248,fwd,313,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,870000,rx,337,tx,249,fwd,315,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,871863,YELLOW
+ALERT,871863,2,20758,1
+DELIVERED,871870,20758,7,1
+BTN,872169,YELLOW
+INFO,this alert is already on its way
+BTN,873519,YELLOW
+INFO,this alert is already on its way
+ALERT,874370,2,20758,2
+BTN,874919,YELLOW
+INFO,this alert is already on its way
+STAT,875000,rx,341,tx,252,fwd,317,macBlocked,0,lineBlocked,0,queueDrop,0
+ACKED,875246,20758,3383
+STAT,880000,rx,344,tx,252,fwd,319,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,885000,rx,347,tx,253,fwd,322,macBlocked,0,lineBlocked,0,queueDrop,0
+BTN,886307,RED
+ALERT,886307,1,20759,1
+DELIVERED,886315,20759,8,1
+ACKED,887598,20759,1291
+STAT,890000,rx,350,tx,254,fwd,323,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,895000,rx,353,tx,255,fwd,326,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,900000,rx,355,tx,255,fwd,328,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,905000,rx,357,tx,256,fwd,330,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,910000,rx,359,tx,257,fwd,332,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,915000,rx,362,tx,257,fwd,335,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,920000,rx,363,tx,258,fwd,336,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,925000,rx,366,tx,258,fwd,339,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,930000,rx,368,tx,259,fwd,341,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,935000,rx,370,tx,259,fwd,343,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,940000,rx,372,tx,260,fwd,345,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,945000,rx,375,tx,261,fwd,348,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,950000,rx,376,tx,261,fwd,349,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,955000,rx,379,tx,262,fwd,352,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,960000,rx,381,tx,262,fwd,354,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,965000,rx,383,tx,263,fwd,356,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,970000,rx,385,tx,263,fwd,358,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,975000,rx,388,tx,264,fwd,361,macBlocked,0,lineBlocked,0,queueDrop,0
+STAT,980000,rx,389,tx,265,fwd,362,macBlocked,0,lineBlocked,0,queueDrop,0
