@@ -11,6 +11,15 @@ reboots and failures. **Only measured values go into the README, CV and paper.**
 4. Name files `<site>_<exp>_<condition>_run<k>_<board>.log`, e.g. `lab_E2_1relay_run03_field.log`.
 5. Repeat each condition **at least 30 times** (50 is better); randomise the order of conditions; keep a lab notebook.
 
+### Recorded session (E1 pilots — 22 Dec 2026)
+- Date / time: 2026-12-22, ~20:35–22:00 +03
+- Location: Jadriyah, Baghdad (indoors, line of sight)
+- Distances: ~2 m / 2 m (field-relay / relay-center; differs from 1 m + 1 m protocol reference)
+- Firmware version: `1626e40` on branch `e1-pilot-logs` (root commit `45e60a9` + `ECHO_Field.ino` `GPIO15` ACK remap; checklist PDF at `66923ee`)
+- Boards & ports: Center ESP32-Dev (ID 1, `EC:E3:34:1B:28:18`, `COM5` noted on checklist), Relay ESP32-CAM (ID 2, `FC:E8:C0:A1:F3:04`, 470 µF cap), Field ESP32-S3 (`80:B5:4E:C5:DD:10`, `COM8` logged)
+- Power & RF notes: 5 V supply, Wi-Fi channel 1 (no routers); `macBlocked,0`, `lineBlocked,0`, `queueDrop,0` on logged `STAT` lines
+- Scope caveat: Field (`COM8`) logs only; post-fix captures are short pilots (2–4 alerts each, 10 alerts total), not full 30-trial runs
+
 ## 2. Metrics
 | Metric | Definition | Source |
 |---|---|---|
@@ -51,43 +60,50 @@ Fill in measured values only (include Wilson 95% CI for proportions and median /
 
 | Exp | Condition / Parameter | N (alerts / pings) | Delivery Ratio (Wilson 95% CI) | 1st-Attempt Success (Wilson 95% CI) | Delivery Delay Median / p95 (ms, Bootstrap CI) | Alert-to-Screen / ACK Latency (ms) | TX Overhead / Notes |
 |---|---|---|---|---|---|---|---|
-| E1 | 1 m + 1 m LOS (baseline) | | | | | | |
-| E2 | First hop 5 / 10 / 20 m; second hop 5 / 10 / 20 m | | | | | | |
-| E3 | `START_TTL` = 1, 2, 4 | | | | | | |
-| E4 | 0, 1, 2 walls (field-relay / relay-center) | | | | | | |
-| E5 | Wi-Fi Ch 1, 6, 11 under active traffic | | | | | | |
-| E6 | Ablation (v1, v2, no-burst, no-keepalive, bcast-1st-hop) | | | | | | |
-| E7 | 20 reboots per node (field, center, relay), RED at +1 s | | | | | | |
-| E8 | Outage & recovery (relay, field, center) | | | | | | |
-| E9 | Load (`TELEMETRY_MS` / active field nodes) | | | | | | |
-| E10 | Operator ACK at +0.3 s (with/without packet loss) | | | | | | |
+| E1 | ~2 m + 2 m LOS (`lab_E1_run03_field.log`, latest clean pilot) | 4 / — | 100.0% (4/4; CI: —) | 100.0% (CI: —) | 9.0 / 9.0 (mean 8.8, max 10.0; CI: —) | ACK med 17924.0 (mean 17918.5, max 46988.0) | Partial pilot; see pilot notes below |
+| E2 | First hop 5 / 10 / 20 m; second hop 5 / 10 / 20 m | — | — | — | — | — | Not measured |
+| E3 | `START_TTL` = 1, 2, 4 | — | — | — | — | — | Not measured |
+| E4 | 0, 1, 2 walls (field-relay / relay-center) | — | — | — | — | — | Not measured |
+| E5 | Wi-Fi Ch 1, 6, 11 under active traffic | — | — | — | — | — | Not measured |
+| E6 | Ablation (v1, v2, no-burst, no-keepalive, bcast-1st-hop) | — | — | — | — | — | Not measured |
+| E7 | 20 reboots per node (field, center, relay), RED at +1 s | — | — | — | — | — | Not measured |
+| E8 | Outage & recovery (relay, field, center) | — | — | — | — | — | Not measured |
+| E9 | Load (`TELEMETRY_MS` / active field nodes) | — | — | — | — | — | Not measured |
+| E10 | Operator ACK at +0.3 s (with/without packet loss) | — | — | — | — | — | Not measured |
+
+Pilot runs in `data/` (not merged into headline E1):
+- `aborted_run01_field.log` (44,382 B, pre-`GPIO15` fix): 10 pressed, 9/90.0% delivered, 77.8% 1st attempt, mean tries 4.33, delay 6120.2 / 8.0 / 20136.0 / 34891.0 ms (mean/med/p95/max), ACK mean 8762.3 / med 3051.0 ms
+- `lab_E1_run01_field.log` (pilot, 2,174 B): 4 pressed, 3/75.0% delivered, 100.0% 1st attempt, delay 9.0 / 9.0 / 9.0 / 10.0 ms, ACK med 17379.0 ms
+- `lab_E1_run01_field.log` (clean, 1,840 B): 4 pressed, 4/100.0% delivered, 100.0% 1st attempt, delay 14.2 / 14.0 / 14.0 / 28.0 ms, ACK med 2866.0 ms
+- `lab_E1_run02_field.log` (1,424 B): 2 pressed, 2/100.0% delivered, 0.0% 1st attempt, mean tries 8.00, 1 alert needed 6+ attempts, delay 10447.5 / 20124.0 / 771.0* / 20124.0 ms (`57083` entered `SEARCHING`, 13 tries; *`p95` skewed at `n = 2`)
+- `lab_E1_run03_field.log` (6,075 B): 4 pressed, 4/100.0% delivered, 100.0% 1st attempt, 0 needed 6+ attempts, delay 8.8 / 9.0 / 9.0 / 10.0 ms, ACK mean 17918.5 / med 17924.0 / max 46988.0 ms
 
 ### 4.2 Range, ping RTT, and RSSI table (5 m, 10 m, 20 m)
 
 | Distance (m) | Path / Obstacles | Wi-Fi Channel & Occupancy | Ping Delivery % (100 pings) | RTT Median / p95 (ms) | Mean / Median RSSI (dBm, Core 3.x) | Alert Delivery % (Wilson 95% CI) |
 |---|---|---|---|---|---|---|
-| 5 m | | | | | | |
-| 10 m | | | | | | |
-| 20 m | | | | | | |
+| 5 m | Not measured | — | — | — | — | — |
+| 10 m | Not measured | — | — | — | — | — |
+| 20 m | Not measured | — | — | — | — | — |
 
 ### 4.3 Power consumption table (5 V supply)
 
 | Node | Board & ID | Supply Voltage & Cap | Idle / Standby Current (mA) | Active TX / Alarm Current (mA) | Measurement Method & Notes |
 |---|---|---|---|---|---|
-| Center | ESP32-Dev (ID 1) | 5 V | | | OLED + buzzer + LEDs |
-| Relay | ESP32-CAM (ID 2) | 5 V + 470 µF cap | | | `T_HELLO` / forwarding bursts |
-| Field | ESP32-S3-CAM (ID 3) | 5 V | | | DHT11 + `T_ALERT` retries + LEDs |
+| Center | ESP32-Dev (ID 1) | 5 V | Not measured | Not measured | OLED + buzzer + LEDs (no inline meter logged) |
+| Relay | ESP32-CAM (ID 2) | 5 V + 470 µF cap | Not measured | Not measured | `T_HELLO` / forwarding bursts (no inline meter logged) |
+| Field | ESP32-S3-CAM (ID 3) | 5 V | Not measured | Not measured | DHT11 + `T_ALERT` retries + LEDs (no inline meter logged) |
 
 ### 4.4 Failure, reboot, and recovery timing table (E7 & E8)
 
 | Scenario | Trigger / Fault Injected | Expected State / Indicator | Measured Time to Detect / Flag (s) | Measured Recovery Time After Restore (s) | Notes / Failures Observed |
 |---|---|---|---|---|---|
-| E7 Reboot | Power cycle Field / Center / Relay (20x) | Unique alert ID, no stale drop | | | Compare v1 vs v2 |
-| E8 Relay off | Power off Relay (ID 2), then restore | Field "searching", Relay LINK LED, Center `OFFLINE` | | | |
-| E8 Field off | Power off Field (ID 3), then restore | Center `OFFLINE` (~26 s window) | | | |
-| E8 Center off | Power off Center (ID 1), then restore | Field "no network" (10 s link timeout) | | | |
+| E7 Reboot | Power cycle Field / Center / Relay (20x) | Unique alert ID, no stale drop | — | — | Not run as 20x E7 test; pre-fix `GPIO2` false triggers resolved by `GPIO15` remap |
+| E8 Relay off | Power off Relay (ID 2), then restore | Field "searching", Relay LINK LED, Center `OFFLINE` | — | — | Not timed; `SEARCHING` / retry observed once on `lab_E1_run02_field.log` (`57083`) |
+| E8 Field off | Power off Field (ID 3), then restore | Center `OFFLINE` (~26 s window) | — | — | Not measured |
+| E8 Center off | Power off Center (ID 1), then restore | Field "no network" (10 s link timeout) | — | — | Not measured |
 
 ## 5. Analysis commands
 ```bash
-python tools/analyze.py data/lab_E2_1relay_run03_field.log     # ping and alert statistics of one run
-python tools/stats_helpers.py                                  # demo of the confidence-interval helpers
+python tools/analyze.py data/lab_E1_run03_field.log     # latest clean E1 pilot (also run01, run02)
+python tools/stats_helpers.py                           # demo of the confidence-interval helpers
